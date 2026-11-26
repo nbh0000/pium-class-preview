@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pium-class-preview/sw.js', { scope: '/pium-class-preview/' })})}
